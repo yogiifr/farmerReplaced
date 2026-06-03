@@ -1,0 +1,12 @@
+{
+  "pythonPath": "python",
+  "extraPaths": [
+    "."
+  ],
+  "analysis": {
+    "useLibraryCodeForTypes": true,
+    "diagnosticSeverityOverrides": {
+      "reportUndefinedVariable": "none"
+    }
+  }
+}
